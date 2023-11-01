@@ -1,7 +1,7 @@
 === Direct Password Reset Link | Share a password reset link to the user ===
 Contributors:      giuse
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to:      6.4
 Requires PHP:      7.2
 Stable tag:        0.0.2
 License:           GPLv2 or later
@@ -25,10 +25,6 @@ Then you can share the password reset link by the means you deem most appropriat
 
 
 == Changelog ==
-
-
-= 0.0.2 =
-*Checked WordPress 6.4
 
 = 0.0.1 =
 *Initial release
