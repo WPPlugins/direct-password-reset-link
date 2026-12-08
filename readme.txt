@@ -1,10 +1,9 @@
-=== Direct Password Reset Link ===
+=== Direct Password Reset Link | Share a password reset link to the user ===
 Contributors:      giuse
-Donate link: https://www.buymeacoffee.com/josem
 Requires at least: 4.6
-Tested up to:      6.3
+Tested up to: 7.2
 Requires PHP:      7.2
-Stable tag:        0.0.1
+Stable tag:        0.0.2
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Tags:              user, forgot password, profile
@@ -26,6 +25,10 @@ Then you can share the password reset link by the means you deem most appropriat
 
 
 == Changelog ==
+
+
+= 0.0.2 =
+*Checked WordPress 6.4
 
 = 0.0.1 =
 *Initial release
